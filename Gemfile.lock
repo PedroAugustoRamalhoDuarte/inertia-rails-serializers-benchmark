@@ -84,6 +84,7 @@ GEM
     base64 (0.3.0)
     bcrypt_pbkdf (1.1.1)
     benchmark (0.4.1)
+    benchmark-ips (2.14.0)
     bigdecimal (3.2.2)
     bindex (0.8.1)
     bootsnap (1.18.6)
@@ -393,6 +394,7 @@ PLATFORMS
 DEPENDENCIES
   active_model_serializers
   alba
+  benchmark-ips
   bootsnap
   brakeman
   capybara

@@ -1,34 +1,34 @@
 import { Head, Link } from '@inertiajs/react'
 import Form from './Form'
 
-export default function Edit({ coment }) {
+export default function Edit({ comment }) {
   return (
     <>
-      <Head title="Editing coment" />
+      <Head title="Editing comment" />
 
       <div className="mx-auto md:w-2/3 w-full px-8 pt-8">
-        <h1 className="font-bold text-4xl">Editing coment</h1>
+        <h1 className="font-bold text-4xl">Editing comment</h1>
 
         <Form
-          coment={coment}
+          comment={comment}
           onSubmit={(form) => {
-            form.transform((data) => ({ coment: data }))
-            form.patch(`/coments/${coment.id}`)
+            form.transform((data) => ({ comment: data }))
+            form.patch(`/comments/${comment.id}`)
           }}
-          submitText="Update Coment"
+          submitText="Update Comment"
         />
 
         <Link
-          href={`/coments/${coment.id}`}
+          href={`/comments/${comment.id}`}
           className="ml-2 rounded-lg py-3 px-5 bg-gray-100 inline-block font-medium"
         >
-          Show this coment
+          Show this comment
         </Link>
         <Link
-          href="/coments"
+          href="/comments"
           className="ml-2 rounded-lg py-3 px-5 bg-gray-100 inline-block font-medium"
         >
-          Back to coments
+          Back to comments
         </Link>
       </div>
     </>

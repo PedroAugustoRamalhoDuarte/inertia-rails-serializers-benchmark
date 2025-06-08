@@ -1,5 +1,9 @@
 Rails.application.routes.draw do
-  resources :coments
+  resources :comments
+  get 'posts/benchmark_alba', to: 'posts#benchmark_alba'
+  get 'posts/benchmark_ams', to: 'posts#benchmark_ams'
+  get 'posts/benchmark_panko', to: 'posts#benchmark_panko'
+  get 'posts/benchmark_oj', to: 'posts#benchmark_oj'
   resources :posts
   get 'inertia-example', to: 'inertia_example#index'
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html

@@ -1,10 +1,10 @@
 import { useForm } from '@inertiajs/react'
 
-export default function Form({ coment, onSubmit, submitText }) {
+export default function Form({ comment, onSubmit, submitText }) {
   const form = useForm({
-    name: coment.name || '',
-    body: coment.body || '',
-    post_id: coment.post_id || '',
+    name: comment.name || '',
+    body: comment.body || '',
+    post_id: comment.post_id || '',
   })
   const { data, setData, errors, processing } = form
 

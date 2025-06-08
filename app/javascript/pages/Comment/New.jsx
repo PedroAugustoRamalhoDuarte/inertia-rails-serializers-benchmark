@@ -1,28 +1,28 @@
 import { Head, Link } from '@inertiajs/react'
 import Form from './Form'
 
-export default function New({ coment }) {
+export default function New({ comment }) {
   return (
     <>
-      <Head title="New coment" />
+      <Head title="New comment" />
 
       <div className="mx-auto md:w-2/3 w-full px-8 pt-8">
-        <h1 className="font-bold text-4xl">New coment</h1>
+        <h1 className="font-bold text-4xl">New comment</h1>
 
         <Form
-          coment={coment}
+          comment={comment}
           onSubmit={(form) => {
-            form.transform((data) => ({ coment: data }))
-            form.post('/coments')
+            form.transform((data) => ({ comment: data }))
+            form.post('/comments')
           }}
-          submitText="Create Coment"
+          submitText="Create Comment"
         />
 
         <Link
-          href="/coments"
+          href="/comments"
           className="ml-2 rounded-lg py-3 px-5 bg-gray-100 inline-block font-medium"
         >
-          Back to coments
+          Back to comments
         </Link>
       </div>
     </>

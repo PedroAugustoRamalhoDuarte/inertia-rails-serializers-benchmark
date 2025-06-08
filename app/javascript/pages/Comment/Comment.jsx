@@ -1,17 +1,17 @@
-export default function Coment({ coment }) {
+export default function Comment({ comment }) {
   return (
     <div>
       <p className="my-5">
         <strong className="block font-medium mb-1">Name:</strong>
-        {coment.name?.toString()}
+        {comment.name?.toString()}
       </p>
       <p className="my-5">
         <strong className="block font-medium mb-1">Body:</strong>
-        {coment.body?.toString()}
+        {comment.body?.toString()}
       </p>
       <p className="my-5">
         <strong className="block font-medium mb-1">Post:</strong>
-        {coment.post_id?.toString()}
+        {comment.post_id?.toString()}
       </p>
     </div>
   )

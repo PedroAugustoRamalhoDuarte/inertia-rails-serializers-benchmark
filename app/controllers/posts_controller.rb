@@ -3,6 +3,34 @@ class PostsController < ApplicationController
 
   inertia_share flash: -> { flash.to_hash }
 
+  def benchmark_alba
+    post = Post.includes(:comments).find(1)
+    render inertia: 'Post/Show', props: {
+      post: AlbaPostResource.new(post).serialize
+    }
+  end
+
+  def benchmark_ams
+    post = Post.includes(:comments).find(1)
+    render inertia: 'Post/Show', props: {
+      post: PostSerializer.new(post).as_json
+    }
+  end
+
+  def benchmark_panko
+    post = Post.includes(:comments).find(1)
+    render inertia: 'Post/Show', props: {
+      post: PankoPostSerializer.new.serialize(post)
+    }
+  end
+
+  def benchmark_oj
+    post = Post.includes(:comments).find(1)
+    render inertia: 'Post/Show', props: {
+      post: OjPostSerializer.one(post)
+    }
+  end
+
   # GET /posts
   def index
     @posts = Post.all

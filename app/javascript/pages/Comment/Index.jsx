@@ -1,11 +1,11 @@
 import { Head, Link } from '@inertiajs/react'
 import { Fragment } from 'react'
-import Coment from './Coment'
+import Comment from './Comment'
 
-export default function Index({ coments, flash }) {
+export default function Index({ comments, flash }) {
   return (
     <>
-      <Head title="Coments" />
+      <Head title="Comments" />
       <div className="mx-auto md:w-2/3 w-full px-8 pt-8">
         {flash.notice && (
           <p className="py-2 px-3 bg-green-50 mb-5 text-green-500 font-medium rounded-lg inline-block">
@@ -13,25 +13,25 @@ export default function Index({ coments, flash }) {
           </p>
         )}
         <div className="flex justify-between items-center">
-          <h1 className="font-bold text-4xl">Coments</h1>
+          <h1 className="font-bold text-4xl">Comments</h1>
           <Link
-            href="/coments/new"
+            href="/comments/new"
             className="rounded-lg py-3 px-5 bg-blue-600 text-white block font-medium"
           >
-            New coment
+            New comment
           </Link>
         </div>
 
         <div className="min-w-full">
-          {coments.map((coment) => (
-            <Fragment key={coment.id}>
-              <Coment coment={coment} />
+          {comments.map((comment) => (
+            <Fragment key={comment.id}>
+              <Comment comment={comment} />
               <p>
                 <Link
-                  href={`/coments/${coment.id}`}
+                  href={`/comments/${comment.id}`}
                   className="ml-2 rounded-lg py-3 px-5 bg-gray-100 inline-block font-medium"
                 >
-                  Show this coment
+                  Show this comment
                 </Link>
               </p>
             </Fragment>

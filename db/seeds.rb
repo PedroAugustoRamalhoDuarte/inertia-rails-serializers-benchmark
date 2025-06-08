@@ -2,6 +2,6 @@
 20.times do |i|
   post = Post.create(body: "Post #{i}")
   10.times do |j|
-    Coment.create(name: "Coment #{j}", body: "Coment #{j}", post: post)
+    Comment.create(name: "Coment #{j}", body: "Coment #{j}", post: post)
   end
 end

@@ -127,7 +127,7 @@ def run_benchmark(runs: 1000)
         controller = MockController.new(serializer_name, post)
         request = MockRequest.new
         response = MockResponse.new
-        render_method = ->(options) { options[:json] || options[:template] }
+        render_method = :json
 
         renderer = InertiaRails::Renderer.new(
           true,

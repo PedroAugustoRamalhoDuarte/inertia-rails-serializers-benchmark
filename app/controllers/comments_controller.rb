@@ -6,7 +6,7 @@ class CommentsController < ApplicationController
   # GET /comments
   def index
     @comments = Comment.all
-    render inertia: 'Comment/Index', props: {
+    render inertia: "Comment/Index", props: {
       comments: @comments.map do |comment|
         serialize_comment(comment)
       end
@@ -15,7 +15,7 @@ class CommentsController < ApplicationController
 
   # GET /comments/1
   def show
-    render inertia: 'Comment/Show', props: {
+    render inertia: "Comment/Show", props: {
       comment: serialize_comment(@comment)
     }
   end
@@ -23,14 +23,14 @@ class CommentsController < ApplicationController
   # GET /comments/new
   def new
     @comment = Comment.new
-    render inertia: 'Comment/New', props: {
+    render inertia: "Comment/New", props: {
       comment: serialize_comment(@comment)
     }
   end
 
   # GET /comments/1/edit
   def edit
-    render inertia: 'Comment/Edit', props: {
+    render inertia: "Comment/Edit", props: {
       comment: serialize_comment(@comment)
     }
   end

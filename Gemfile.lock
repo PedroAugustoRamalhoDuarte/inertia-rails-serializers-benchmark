@@ -141,7 +141,7 @@ GEM
       activesupport (>= 5.0.0)
     json (2.12.2)
     jsonapi-renderer (0.2.2)
-    kamal (2.6.1)
+    kamal (2.7.0)
       activesupport (>= 7.0)
       base64 (~> 0.2)
       bcrypt_pbkdf (~> 1.0)
@@ -201,7 +201,7 @@ GEM
       ostruct (>= 0.2)
     oj_serializers (2.0.3)
       oj (>= 3.14.0)
-    ostruct (0.6.1)
+    ostruct (0.6.2)
     panko_serializer (0.8.3)
       activesupport
       oj (> 3.11.0, < 4.0.0)
